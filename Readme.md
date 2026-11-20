@@ -29,3 +29,10 @@ the default screen
 ![adj4](preview/adj4.jpg)
 ![adj5](preview/adj5.jpg)
 
+Some gameplay Shots........................
+![shot1](preview/shot1.jpg)
+![shot2](preview/shot2.jpg)
+![shot3](preview/shot3.jpg)
+![shot4](preview/shot4.jpg)
+
+
