@@ -13,3 +13,15 @@ same as like the previous games we revived before.
 ### setup 
 1. Extract the GloftN2HP folder inside the internal storage/gameloft/games folder like this
 |![paths](preview/path.jpg)|
+
+**OVERALL PATH**
+**Internal storage/gameloft/games/GloftN2HP** LIKE THIS along with Download folder on your phone
+
+2.Install the NOVA 2 apk and make sure to grant the storage permission to access the external game files extracted in the GloftN2HP folder. it might crash on first launch. but after the permission requirement. it will run smoothly.
+
+3.I hadn't hardcoded a single screen size. so it's up to you how you will set the screen.
+ ![slide1](preview/slide1.jpg)
+the default screen
+![slide2](preview/slide2.jpg)
+![adj1](preview/adj1.jpg)
+![adj2](preview/adj3.jpg)
