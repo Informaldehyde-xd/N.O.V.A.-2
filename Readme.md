@@ -10,6 +10,10 @@ same as like the previous games we revived before.
 1. install only if you trust the source.
 2. Virus and malware scan is recommended.
 
+**Enjoy!!**
+
+And consider joining our discord server.....link....
+
 ### setup 
 1. Extract the GloftN2HP folder inside the internal storage/gameloft/games folder like this
 |![paths](preview/path.jpg)|
