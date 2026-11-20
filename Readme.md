@@ -24,4 +24,8 @@ same as like the previous games we revived before.
 the default screen
 ![slide2](preview/slide2.jpg)
 ![adj1](preview/adj1.jpg)
-![adj2](preview/adj3.jpg)
+![adj2](preview/adj2.jpg)
+![adj3](preview/adj3.jpg)
+![adj4](preview/adj4.jpg)
+![adj5](preview/adj5.jpg)
+
