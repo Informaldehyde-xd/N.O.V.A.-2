@@ -12,7 +12,8 @@ same as like the previous games we revived before.
 
 **Enjoy!!**
 
-And consider joining our discord server.....link....
+And consider joining our discord server.....link...
+https://discord.gg/VSCAE3J9J
 
 ### setup 
 1. Extract the GloftN2HP folder inside the internal storage/gameloft/games folder like this
